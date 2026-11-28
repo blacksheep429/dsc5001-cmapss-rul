@@ -8,7 +8,8 @@ import matplotlib.pyplot as plt
 import sys
 base = Path(sys.argv[1]) if len(sys.argv)>1 else Path.cwd()
 p = pd.read_csv(base/'paired_gains.csv')
-out = Path(__file__).resolve().parent
+out = Path(__file__).resolve().parents[1] / 'results' / 'source_target' / 'figures'
+out.mkdir(parents=True, exist_ok=True)
 budgets = sorted(p.budget.unique())
 plt.rcParams.update({'font.size': 12, 'axes.spines.top':False, 'axes.spines.right':False, 'savefig.dpi':240})
 for metric in ('mae','rmse'):
