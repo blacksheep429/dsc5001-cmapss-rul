@@ -1,0 +1,150 @@
+{
+  "source_url": "https://phm-datasets.s3.amazonaws.com/NASA/6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip",
+  "verified_on": "2026-10-31",
+  "outer_archive_sha256": "c9c5dec12a945a82e8bb4446589d7fb3cc057b5e5d81fa1a12e25ee9912ad3b2",
+  "inner_archive_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "archive_crc_verified": true,
+  "subsets": {
+    "FD001": {
+      "train": {
+        "rows": 20631,
+        "columns": 26,
+        "engines": 100,
+        "cycles_per_engine_min": 128,
+        "cycles_per_engine_max": 362,
+        "cycles_per_engine_mean": 206.31,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test": {
+        "rows": 13096,
+        "columns": 26,
+        "engines": 100,
+        "cycles_per_engine_min": 31,
+        "cycles_per_engine_max": 303,
+        "cycles_per_engine_mean": 130.96,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test_endpoint_rul_labels": 100,
+      "test_rul_label_count_matches_engines": true,
+      "test_endpoint_rul_min": 7.0,
+      "test_endpoint_rul_max": 145.0,
+      "train_constant_sensor_indices": [
+        1,
+        5,
+        10,
+        16,
+        18,
+        19
+      ],
+      "readme_train_engines": 100,
+      "readme_test_engines": 100,
+      "readme_engine_counts_match_files": true
+    },
+    "FD002": {
+      "train": {
+        "rows": 53759,
+        "columns": 26,
+        "engines": 260,
+        "cycles_per_engine_min": 128,
+        "cycles_per_engine_max": 378,
+        "cycles_per_engine_mean": 206.76538461538462,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test": {
+        "rows": 33991,
+        "columns": 26,
+        "engines": 259,
+        "cycles_per_engine_min": 21,
+        "cycles_per_engine_max": 367,
+        "cycles_per_engine_mean": 131.23938223938225,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test_endpoint_rul_labels": 259,
+      "test_rul_label_count_matches_engines": true,
+      "test_endpoint_rul_min": 6.0,
+      "test_endpoint_rul_max": 194.0,
+      "train_constant_sensor_indices": [],
+      "readme_train_engines": 260,
+      "readme_test_engines": 259,
+      "readme_engine_counts_match_files": true
+    },
+    "FD003": {
+      "train": {
+        "rows": 24720,
+        "columns": 26,
+        "engines": 100,
+        "cycles_per_engine_min": 145,
+        "cycles_per_engine_max": 525,
+        "cycles_per_engine_mean": 247.2,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test": {
+        "rows": 16596,
+        "columns": 26,
+        "engines": 100,
+        "cycles_per_engine_min": 38,
+        "cycles_per_engine_max": 475,
+        "cycles_per_engine_mean": 165.96,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test_endpoint_rul_labels": 100,
+      "test_rul_label_count_matches_engines": true,
+      "test_endpoint_rul_min": 6.0,
+      "test_endpoint_rul_max": 145.0,
+      "train_constant_sensor_indices": [
+        1,
+        5,
+        16,
+        18,
+        19
+      ],
+      "readme_train_engines": 100,
+      "readme_test_engines": 100,
+      "readme_engine_counts_match_files": true
+    },
+    "FD004": {
+      "train": {
+        "rows": 61249,
+        "columns": 26,
+        "engines": 249,
+        "cycles_per_engine_min": 128,
+        "cycles_per_engine_max": 543,
+        "cycles_per_engine_mean": 245.97991967871485,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test": {
+        "rows": 41214,
+        "columns": 26,
+        "engines": 248,
+        "cycles_per_engine_min": 19,
+        "cycles_per_engine_max": 486,
+        "cycles_per_engine_mean": 166.18548387096774,
+        "missing_numeric_values": 0,
+        "duplicate_engine_cycle_pairs": 0,
+        "cycles_start_at_one_and_are_contiguous": true
+      },
+      "test_endpoint_rul_labels": 248,
+      "test_rul_label_count_matches_engines": true,
+      "test_endpoint_rul_min": 6.0,
+      "test_endpoint_rul_max": 195.0,
+      "train_constant_sensor_indices": [],
+      "readme_train_engines": 248,
+      "readme_test_engines": 249,
+      "readme_engine_counts_match_files": false
+    }
+  }
+}

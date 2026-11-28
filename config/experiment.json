@@ -1,0 +1,30 @@
+{
+  "budgets": [5, 10, 20],
+  "repeats": 10,
+  "sample_seed": 5001,
+  "validation_fraction": 0.2,
+  "validation_cutoff_fraction": 0.6,
+  "pilot": {"budget": 5, "repeat": 1},
+  "features": {
+    "current": ["cycle", "settings_1_to_3", "sensors_1_to_21"],
+    "sensor_history": ["mean", "population_sd"],
+    "window": 10,
+    "short_history": "available_prefix"
+  },
+  "rul": {"training": "failure_cycle_minus_current_cycle", "cap": null},
+  "random_forest": {
+    "n_estimators": 64,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "random_state": 15001,
+    "n_jobs": 1
+  },
+  "data_sha256": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "train_FD002.txt": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "test_FD002.txt": "de7b5bf7e998a985c378488480528b7c02cff1406a46740def362dda8d9b4e02",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+    "RUL_FD002.txt": "c851dd96a6ea6998d3c4a8f834d3c8013aa90e93a6ed950dc826ad0655b2906b"
+  }
+}

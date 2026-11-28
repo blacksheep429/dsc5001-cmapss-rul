@@ -1,0 +1,16 @@
+{
+  "phase": "pilot",
+  "config_sha256": "8d99dbc43b2daf18ed0d42114f96fd303f48f3d294d208c3d44cc10cb0108d0b",
+  "manifest_sha256": "3639dd512554b37e3bc311417518b823d600277f460c27a452df5aa5d6074bfa",
+  "data_sha256": {
+    "train_FD002.txt": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f"
+  },
+  "python": "3.14.7",
+  "packages": {
+    "numpy": "2.4.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  }
+}

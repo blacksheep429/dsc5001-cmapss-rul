@@ -1,0 +1,15 @@
+/.venv/
+/data/raw/
+/tmp/
+__pycache__/
+*.py[cod]
+/*.pdf
+/*.docx
+/Team-XX-Proposal.md
+/draft.md
+/proposal revise.md
+/DSC5001_Project_说明总结.md
+/C-MAPSS_数据核验与研究定位.md
+/归档_旧选题与方案/
+.env
+.env.*
