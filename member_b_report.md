@@ -42,7 +42,7 @@ python scripts/run_source_target.py --phase full
 
 ```bash
 python -m pip install pandas matplotlib
-python results/source_target/figures/plot_results.py results/source_target/full
+python scripts/plot_results.py results/source_target/full
 ```
 
 ## 图表
